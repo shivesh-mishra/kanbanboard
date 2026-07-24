@@ -1,0 +1,42 @@
+.wrapper {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: var(--bg-raised);
+  border: 1px solid var(--rule-strong);
+  border-radius: 4px;
+  padding: 0 12px;
+  min-width: 220px;
+  transition: border-color 0.15s ease;
+}
+.wrapper:focus-within {
+  border-color: var(--accent-focus);
+  box-shadow: 0 0 0 2px rgba(91, 141, 190, 0.15);
+}
+.icon {
+  color: var(--bone-dim);
+  display: flex;
+  align-items: center;
+  line-height: 0;
+}
+.input {
+  background: transparent;
+  border: none;
+  color: var(--bone);
+  font-size: 14px;
+  padding: 10px 0;
+  width: 100%;
+}
+.input::placeholder {
+  color: var(--bone-dim);
+  opacity: 0.85;
+}
+.input:focus {
+  outline: none;
+}
+.input::-webkit-search-cancel-button {
+  filter: invert(0.7);
+  cursor: pointer;
+  height: 14px;
+  width: 14px;
+}

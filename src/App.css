@@ -1,0 +1,116 @@
+:root {
+  --bg: #1c1b1a;
+  --bg-raised: #242220;
+  --surface-card: #fbf8f1;
+  --ink: #232020;
+  --ink-soft: #5a5450;
+  --bone: #e8e4dc;
+  --bone-dim: #a8a29a;
+  --rule: rgba(232, 228, 220, 0.12);
+  --rule-strong: rgba(232, 228, 220, 0.22);
+  --accent-high: #c4432b;
+  --accent-medium: #c48a2b;
+  --accent-low: #3b7a57;
+  --accent-focus: #5b8dbe;
+  --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
+  --font-sans: 'IBM Plex Sans', system-ui, sans-serif;
+  --radius-card: 3px;
+}
+* {
+  box-sizing: border-box;}
+  html, body {
+  margin: 0;
+  padding: 0;
+  background: var(--bg);
+  color: var(--bone);
+  font-family: var(--font-sans);
+  -webkit-font-smoothing: antialiased;
+}
+#root {
+  min-height: 100vh;
+}
+button {
+  font-family: inherit;
+  cursor: pointer;
+}
+input, select, textarea {
+  font-family: inherit;
+}
+::selection {
+  background: var(--accent-focus);
+  color: var(--surface-card);
+}
+a:focus-visible,
+button:focus-visible,
+input:focus-visible,
+select:focus-visible,
+textarea:focus-visible,
+[tabindex]:focus-visible {
+  outline: 2px solid var(--accent-focus);
+  outline-offset: 2px;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;}
+}
+.app-shell {
+  max-width: 1400px;
+  margin: 0 auto;
+  padding: 32px 40px 64px;
+}
+.app-header {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 24px;
+  margin-bottom: 28px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--rule-strong);
+  flex-wrap: wrap;
+}
+.app-header__title {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  font-size: 22px;
+  letter-spacing: 0.02em;
+  color: var(--bone);
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.app-header__title .stamp {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background: var(--accent-low);
+  box-shadow: 0 0 0 3px rgba(59, 122, 87, 0.2);
+}.app-header__subtitle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--bone-dim);
+  letter-spacing: 0.04em;
+  text-transform: uppercase;}
+.app-toolbar {
+  display: flex;
+  gap: 20px;
+  align-items: flex-start;
+  margin-bottom: 28px;
+  flex-wrap: wrap;
+}
+.empty-board 
+{
+  font-family: var(--font-mono);
+  color: var(--bone-dim);
+  font-size: 13px;
+  padding: 40px 0;
+  text-align: center;
+  border: 1px dashed var(--rule-strong);
+  border-radius: var(--radius-card);
+}

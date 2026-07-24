@@ -1,0 +1,68 @@
+.column {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  background: var(--bg-raised);
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: 0 0 12px;
+}
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 14px 16px;
+  border-bottom: 1px solid var(--rule-strong);
+  background: rgba(0, 0, 0, 0.02);
+}.title {
+  font-family: var(--font-mono);
+  font-size: 13px;
+  font-weight: 600;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: var(--bone);
+  margin: 0;
+}
+.count {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--bone-dim);
+  border: 1px solid var(--rule-strong);
+  border-radius: 10px;
+  padding: 1px 8px;
+}
+.dropZone {
+  flex: 1;
+  padding: 14px 12px 4px;
+  min-height: 120px;
+  border-radius: 4px;
+  transition: background 0.12s ease;
+}
+.dropZoneActive {
+  background: rgba(91, 141, 190, 0.08);
+  outline: 1px dashed var(--accent-focus);
+}
+.empty {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  color: var(--bone-dim);
+  text-align: center;
+  padding: 24px 8px;
+  letter-spacing: 0.03em;
+}
+.addButton {
+  margin: 8px 12px 0;
+  padding: 6px 12px;
+  background: transparent;
+  border: 1px dashed var(--rule);
+  border-radius: 4px;
+  color: var(--bone-dim);
+  cursor: pointer;
+  font-size: 12px;
+  transition: all 0.2s;
+}
+.addButton:hover {
+  background: rgba(91, 141, 190, 0.08);
+  border-color: var(--accent-focus);
+  color: var(--bone);
+}
